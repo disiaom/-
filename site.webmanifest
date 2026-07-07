@@ -1,0 +1,10 @@
+{
+  "name": "A股多轮协议转让研究库",
+  "short_name": "协议转让库",
+  "description": "A股多轮协议转让与两期协议过户案例统计、控制权变更科普",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#060a12",
+  "theme_color": "#0ea5e9",
+  "lang": "zh-CN"
+}

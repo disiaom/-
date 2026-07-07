@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 公网部署后请运行 publish.ps1 生成带绝对地址的 robots.txt
+Sitemap: sitemap.xml
